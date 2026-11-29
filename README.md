@@ -1,2 +1,2 @@
-# My-music-
+# My-music
 My first music app
